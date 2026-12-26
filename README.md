@@ -3,6 +3,8 @@
 Loads a year of public electricity data from two APIs into PostgreSQL, shapes it
 with SQL views, and shows it in a Power BI report.
 
+![Power BI report: headline figures, generation by source, carbon intensity by month, and wholesale price by hour and by wind share](dashboard.png)
+
 ```
 Elexon + Carbon Intensity APIs  ->  load_energy.py  ->  PostgreSQL  ->  SQL views  ->  energy.pbix
 ```
@@ -25,14 +27,13 @@ These are patterns in one year of data, not proof of cause.
 | `sql/01_schema.sql` | Tables |
 | `sql/02_views.sql` | Reporting views, including `v_load_check` for data gaps |
 | `energy.pbix` | Power BI report |
+| `dashboard.png` | Screenshot of the report |
 
 ## Run it
 
 Needs Windows, PostgreSQL 17 on port 5432, Python 3.11+ and Power BI Desktop.
 
 ```powershell
-<img width="953" height="552" alt="{DF0BC94D-F79E-4B43-A076-A591C9977DB3}" src="https://github.com/user-attachments/assets/0181aeba-3e9e-43a6-8831-e06950fa88c7" />
-
 pip install requests
 powershell -ExecutionPolicy Bypass -File .\setup_db.ps1
 python load_energy.py
