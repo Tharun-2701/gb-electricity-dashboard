@@ -31,6 +31,8 @@ These are patterns in one year of data, not proof of cause.
 Needs Windows, PostgreSQL 17 on port 5432, Python 3.11+ and Power BI Desktop.
 
 ```powershell
+<img width="953" height="552" alt="{DF0BC94D-F79E-4B43-A076-A591C9977DB3}" src="https://github.com/user-attachments/assets/0181aeba-3e9e-43a6-8831-e06950fa88c7" />
+
 pip install requests
 powershell -ExecutionPolicy Bypass -File .\setup_db.ps1
 python load_energy.py
